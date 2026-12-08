@@ -105,8 +105,21 @@ python -m src.explain --patient 0
 python -m src.explain --committee
 ```
 
-`--committee` читает `results/metrics.json`, поэтому сначала выполните
-`python -m src.run_all` (или откройте готовый файл в репозитории).
+`--committee` читает готовый `results/metrics.json` (он лежит в репозитории),
+поэтому команда работает сразу после клонирования. Если вы пересчитали
+пайплайн, файл обновится.
+
+### Ноутбук
+
+В GitHub ноутбук уже содержит сохранённые выводы. Перезапустить его в том же
+окружении можно так:
+
+```bash
+pip install -r requirements-dev.txt
+python -m ipykernel install --user --name xai-heart --display-name "XAI Heart"
+python -m nbconvert --to notebook --execute --inplace \
+  --ExecutePreprocessor.kernel_name=xai-heart notebooks/Heart_Disease_UCI.ipynb
+```
 
 ---
 
