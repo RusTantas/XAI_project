@@ -17,7 +17,6 @@ CatBoost + TreeSHAP, проверка объяснений и готовые о�
 | **Проверка объяснения** | [`src/checks.py`](src/checks.py), [`results/metrics.json`](results/metrics.json), §5 [дизайн-дока](docs/design_doc.md) | ✅ аддитивность, deletion, bootstrap-стабильность, согласие с permutation importance |
 | **Ответы пользователям объяснения** | [`docs/user_answers.md`](docs/user_answers.md), `python -m src.explain` | ✅ врач и комиссия: 12 вопросов с ответами на реальных числах |
 | **Дизайн-док** | [`docs/design_doc.md`](docs/design_doc.md) | ✅ версия 3: что реализовано, результаты, ограничения |
-| **План защиты 10 минут** | [`docs/defense.md`](docs/defense.md) | ✅ тайминг, демо, вероятные вопросы |
 
 ---
 
@@ -89,7 +88,7 @@ python -m src.run_all              # ~35 c: модель, SHAP, проверки
 ```
 models/catboost_heart.cbm     обученная модель (в git не входит)
 results/metrics.json          все числа: AUC, проверки, вклады пациентов
-figures/fig*.png             6 графиков для отчёта и защиты
+figures/fig*.png             6 графиков для отчёта
 ```
 
 ### Ответы пользователям из командной строки
@@ -132,8 +131,7 @@ python -m nbconvert --to notebook --execute --inplace \
 │   └── README.md                     # источник, лицензия, пропуски
 ├── docs/
 │   ├── design_doc.md                 # дизайн-док v3 (главный документ)
-│   ├── user_answers.md               # ответы врачу и комиссии
-│   └── defense.md                    # план защиты на 10 минут
+│   └── user_answers.md               # ответы врачу и комиссии
 ├── figures/                          # графики, пересобираются run_all
 ├── notebooks/
 │   └── Heart_Disease_UCI.ipynb       # ноутбук с выполнениями
