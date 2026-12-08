@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Ноутбук и пересоздание данных
+ipykernel==7.4.0
+nbconvert==7.17.2
+nbformat==5.11.1
+ucimlrepo==0.0.7
